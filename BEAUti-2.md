@@ -19,3 +19,7 @@ Partitions
 * These items may also be shared between one or more partitions.
 * Whenever it occurs in the template XML, string "$(n)" is substituted for each partition name in turn.
 * The BEASTObject id suffixes ".s:$(n)", ".c:$(n)" and ".t:$(n)" have special hard-coded significance.
+
+# Don't understand yet:
+
+* `if="isinitializing"`
