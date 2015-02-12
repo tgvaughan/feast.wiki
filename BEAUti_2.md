@@ -13,3 +13,7 @@ Input Editors
 Partitions
 ----------
 
+* A partition is a portion of sequence data that may have its own site model, clock model and tree.
+* These items may also be shared between one or more partitions.
+* Whenever it occurs in the template XML, string "$(n)" is substituted for each partition name in turn.
+* The BEASTObject id suffixes ".s:$(n)", ".c:$(n)" and ".t:$(n)" have special hard-coded significance.
