@@ -12,6 +12,10 @@ Input Editors
 
 * Each InputEditor object lives only for the duration it is displayed on the screen.
 
+* List inputs can only be edited by ListInputEditors.
+
+* The default ListInputEditor does _not_ make use of custom InputEditors to edit elements of the list input.
+
 Partitions
 ----------
 
