@@ -16,6 +16,8 @@ Input Editors
 
 * The default ListInputEditor does _not_ make use of custom InputEditors to edit elements of the list input.
 
+* ListInputEditors are dangerous, as they muck with the model without being asked.
+
 Partitions
 ----------
 
