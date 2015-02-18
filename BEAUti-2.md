@@ -26,6 +26,12 @@ Partitions
 * Whenever it occurs in the template XML, string "$(n)" is substituted for each partition name in turn.
 * The BEASTObject id suffixes ".s:$(n)", ".c:$(n)" and ".t:$(n)" have special hard-coded significance.
 
+Connectors
+----------
+
+* Connect components of a subtemplate to the model described by the main template.
+* Connection happens at startup, and every time a panel is refreshed.
+
 # Don't understand yet:
 
 * `if="isinitializing"`
