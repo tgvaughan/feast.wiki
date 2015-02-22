@@ -4,6 +4,8 @@ Overview
 * The template is a regular BEAST XML file containing a `<beauticonfig>` element.
 * When BEAUti loads, the objects corresponding to all elements besides the `<beauticonfig>` element are created - i.e. a prototype BEAST model is created in memory.  In the Standard.xml template, these elements are at the end of the file.
 
+* It is **not** currently the case that any BEAST 2 Runnable can be used in place of MCMC.  BEAUti assumes that the Runnable is of this type, and raises errors if it is not.  For instance, BEAUti attempts to cast the Runnable to type MCMC during initialization.  Additionally, BEAUti will attempt to add a "data" input to whatever Runnable you provide.
+
 Input Editors
 -------------
 
