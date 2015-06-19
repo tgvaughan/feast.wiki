@@ -1,7 +1,18 @@
-Overview
---------
+This file contains some notes that I've collected during the process of writing BEAUti templates.  Keep in mind that I am not at all an expert at this and many (all?) of these notes may be flawed or just plain wrong.  That said, believing these things to be correct has allowed me to generate at least one non-trivial BEAUti template.
+
+Due to the complexity of BEAUti, I take an empirical approach to template design:
+
+1. Strip the existing Standard.xml template down to the absolute bare essentials needed for BEAUti to load successfully, import an alignment successfully and save the resulting model to disk.  (The stripped-down template that I use is [here](https://gist.github.com/tgvaughan/21bed31f550544b2e565).)
+
+2. _Slowly_ flesh this template out, with reference to Standard.xml, testing _every_ line to make sure that BEAUti still runs.
+
+This is the only approach that has led me to any success for non-trivial templates.  If I try to introduce too many (i.e. 2) changes I find that I'm more-or-less guaranteed to have BEAUti produce some opaque error that can take hours to sort out (if ever).
+
+General notes
+-------------
 
 * The template is a regular BEAST XML file containing a `<beauticonfig>` element.
+
 * When BEAUti loads, the objects corresponding to all elements besides the `<beauticonfig>` element are created - i.e. a prototype BEAST model is created in memory.  In the Standard.xml template, these elements are at the end of the file.
 
 * It is **not** currently the case that any BEAST 2 Runnable can be used in place of MCMC in this default model.  BEAUti assumes that the Runnable is of this type, and raises errors if it is not.  For instance, BEAUti attempts to cast the Runnable to type MCMC during initialization.  Additionally, BEAUti will attempt to add a "data" input to whatever Runnable you provide.
