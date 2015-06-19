@@ -17,6 +17,8 @@ General notes
 
 * It is **not** currently the case that any BEAST 2 Runnable can be used in place of MCMC in this default model.  BEAUti assumes that the Runnable is of this type, and raises errors if it is not.  For instance, BEAUti attempts to cast the Runnable to type MCMC during initialization.  Additionally, BEAUti will attempt to add a "data" input to whatever Runnable you provide.
 
+* The `BeautiSubtemplate` class and, by extention, the `BeautiAlignmentProvider` assume that it is a `GenericTreeLikelihood` that the alignment is being handed to.  If you have some other arbitrary `Distribution` that you'd like the existing BEAUti classes to hand an alignment to, forget about it.  You'll have to write your own BeautiSubTemplate class or somehow coerce your `Distribution` into a `GenericTreeLikelihood`.
+
 Input Editors
 -------------
 
