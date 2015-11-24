@@ -48,6 +48,13 @@ Connectors
 * Connect components of a subtemplate to the model described by the main template.
 * Connection happens at startup, and every time a panel is refreshed.
 
+Subtemplates
+------------
+
+Warning: I'm still very confused about subtemplates and the way they are used by BEAUti.
+* In the case of tree prior subtemplates, the `id` attribute is deCamelCased to produce a "De Camel Cased" title for the subtemplate.
+* It seems to be important that the value of the `id` attribute be the same as the prefix (the bit before the partition id) of the value of the `mainid` attribute.
+
 SNAFU: Expected errors
 ----------------------
 
