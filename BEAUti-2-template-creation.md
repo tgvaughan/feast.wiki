@@ -34,6 +34,9 @@ Input Editors
 * ListInputEditors are dangerous, as they muck with the model without being asked.
 
 * It is possible for InputEditors to dynamically create new BEASTObjects to serve as values for the input the editor is managing.  However, after setting the new value of `m_input`, be sure to call `BEASTObjectPanel.addPluginToMap(bo, doc)` where `bo` is the newly created BEASTObject and `doc` is the `BeautiDoc` instance held in the `InputEditor` field of that name.
+
+* InputEditor classes must be located in a package named beast.app.*.beauti, otherwise they will not be used.
+
 Partitions
 ----------
 
