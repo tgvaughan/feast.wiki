@@ -1,3 +1,5 @@
+**WARNING: These notes are obsolete!**  BEAST 2.7 includes major modifications to BEAUti which mean that much of what is written here is no longer accurate (if it ever was).
+
 This file contains some notes that I've collected during the process of writing BEAUti templates.  Keep in mind that I am not at all an expert at this and many (all?) of these notes may be flawed or just plain wrong.  That said, believing these things to be correct has allowed me to generate at least one non-trivial BEAUti template.
 
 Due to the complexity of BEAUti, I take an empirical approach to template design:
